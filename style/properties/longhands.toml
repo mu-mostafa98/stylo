@@ -2340,7 +2340,6 @@ affects = ""
 type = "VectorEffect"
 initial = "computed::VectorEffect::none()"
 struct = "svg"
-engine = "gecko"
 animation_type = "discrete"
 spec = "https://svgwg.org/svg2-draft/coords.html#VectorEffects"
 affects = "layout"
@@ -3893,7 +3892,6 @@ initial = "computed::ImageOrientation::FromImage"
 
 [text-anchor]
 struct = "inherited_svg"
-engine = "gecko"
 spec = "https://svgwg.org/svg2-draft/text.html#TextAnchorProperty"
 animation_type = "discrete"
 affects = "layout"
@@ -3920,7 +3918,6 @@ initial = "computed::ColorInterpolation::Linearrgb"
 
 [shape-rendering]
 struct = "inherited_svg"
-engine = "gecko"
 spec = "https://svgwg.org/svg2-draft/painting.html#ShapeRenderingProperty"
 animation_type = "discrete"
 affects = "paint"
